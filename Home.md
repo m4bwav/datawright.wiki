@@ -5,6 +5,7 @@
 - [Install](Install)
 - [Change data capture](Change-data-capture): `dw.py diff`
 - [Profiling](Profiling): `dw.py profile` and thin-data flags
+- [Upsert](Upsert): `dw.py upsert` into sqlite by key
 - [Practices](Practices): upserts, model targets, light tools first
 
 Source and issues: [m4bwav/datawright](https://github.com/m4bwav/datawright).
