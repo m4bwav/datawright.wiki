@@ -1,1 +1,10 @@
-datawright wiki.
+![A lamp-lit desk with two glowing tables of rows, changed cells in orange](https://raw.githubusercontent.com/m4bwav/datawright/main/.github/images/banner.jpg)
+
+**datawright** is an agent skill, plus a standard-library Python script, for data engineering and data science that fits on one machine.
+
+- [Install](Install)
+- [Change data capture](Change-data-capture): `dw.py diff`
+- [Profiling](Profiling): `dw.py profile` and thin-data flags
+- [Practices](Practices): upserts, model targets, light tools first
+
+Source and issues: [m4bwav/datawright](https://github.com/m4bwav/datawright).
