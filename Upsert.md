@@ -1,5 +1,3 @@
-# Upsert
-
 `dw.py upsert` writes the rows of a CSV or JSON file into a sqlite table by key. Added in 0.3.0.
 
 ```

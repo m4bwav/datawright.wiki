@@ -2,7 +2,9 @@
 
 **datawright** is an agent skill, plus a standard-library Python script, for data engineering and data science that fits on one machine.
 
+- [Getting started](Getting-Started): what to install, then the plugin, then a first run.
 - [Install](Install)
+- [Troubleshooting](Troubleshooting): errors and their fixes.
 - [Change data capture](Change-data-capture): `dw.py diff`
 - [Profiling](Profiling): `dw.py profile` and thin-data flags
 - [Upsert](Upsert): `dw.py upsert` into sqlite by key

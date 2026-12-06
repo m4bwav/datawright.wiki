@@ -1,5 +1,3 @@
-# Profiling
-
 Profile every input you did not make before trusting it.
 
 ```

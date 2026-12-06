@@ -1,5 +1,3 @@
-# Change data capture
-
 Compare two dated snapshots by a key and process only what changed.
 
 ```
