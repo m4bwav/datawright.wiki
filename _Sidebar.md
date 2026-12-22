@@ -8,3 +8,4 @@
 - [Profiling](Profiling)
 - [Upsert](Upsert)
 - [Practices](Practices)
+- [Command list](Command-List)
