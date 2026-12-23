@@ -8,4 +8,6 @@
 - [Profiling](Profiling)
 - [Upsert](Upsert)
 - [Practices](Practices)
+- [Worked examples](Worked-Examples)
+- [Commands by task](Commands-by-Task)
 - [Command list](Command-List)

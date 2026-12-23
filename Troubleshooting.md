@@ -6,4 +6,4 @@ Errors a missing or wrong prerequisite gives, and their fixes.
 - **Typing `python` opens the Microsoft Store.** A Windows shortcut stands in for Python. Install it from python.org ([Install Python](Install-Python#windows)).
 - **`SyntaxError` when `dw.py` starts.** The Python is older than 3.10. Install a newer one.
 - **`No such file or directory` for `dw.py`.** Give the full path to the script inside the plugin folder, or `cd` to that folder first.
-- **`no such column` or a key error from `diff` or `upsert`.** The `--key` column name must match the file's header exactly, including case.
+- **`error: key ['idd'] not in columns ['id', 'a']`** from `diff` or `upsert`. The name after `--key` must match the file's header exactly, including case.

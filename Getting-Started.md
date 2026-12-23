@@ -28,4 +28,4 @@ Then compare two exports of the same table by their `id` column:
 python skills/datawright/scripts/dw.py diff old.csv new.csv --key id
 ```
 
-Or ask the agent: "what changed between old.csv and new.csv?"
+Or ask the agent: "what changed between old.csv and new.csv?" More in [Worked examples](Worked-Examples).

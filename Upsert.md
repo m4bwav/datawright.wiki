@@ -6,7 +6,7 @@ python skills/datawright/scripts/dw.py upsert new.csv store.db --table items --k
 
 - Creates the table on first use (TEXT columns, unique key) and adds columns that appear later.
 - Rows whose values did not change are left alone, so rerunning the same file reports `inserted 0  updated 0  unchanged N`.
-- Refuses duplicate or empty keys (exit 2): dedupe first, for example with `dw.py diff`.
+- Refuses duplicate or empty keys (exit 2): dedupe first with `dw.py dedupe` ([example](Worked-Examples#one-row-per-key)).
 - Composite keys: `--key region,id`.
 
 Exit codes: 0 ok, 2 usage or input error.
